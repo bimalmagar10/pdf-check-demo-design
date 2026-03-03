@@ -1,0 +1,49 @@
+{
+  "pageError": {
+    "403": {
+      "title": "Unauthorized",
+      "message": "You don't have access to this page"
+    },
+    "404": {
+      "title": "Not Found",
+      "message": "This page could not be found"
+    },
+    "error-boundary": {
+      "title": "Error",
+      "message": "We encountered an unexpected error"
+    },
+    "unknown-server-error": {
+      "title": "Error",
+      "message": "An unexpected server error occurred"
+    },
+    "unknown-auth-error": {
+      "title": "Error",
+      "message": "An authentication error occurred"
+    },
+    "unknown": {
+      "title": "Error",
+      "message": "We encountered an unexpected error"
+    },
+    "goHome": "Home",
+    "goBack": "Back"
+  },
+  "confirmResponsiveDrawer": {
+    "cancelText": "Cancel",
+    "confirmText": "Confirm",
+    "heading": "Are you sure?"
+  },
+  "backButton": {
+    "label": "Back"
+  },
+  "preventNavigation": {
+    "confirmLabel": "Are you sure you want to leave?"
+  },
+  "errorBoundary": {
+    "title": "Unknown Error",
+    "details": "Details",
+    "description": "An unexpected error occurred while loading this content",
+    "unknown": "Unknown",
+    "copyError": "Copy Error",
+    "copied": "Copied"
+  }
+}

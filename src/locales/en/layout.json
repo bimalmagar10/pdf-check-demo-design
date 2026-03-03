@@ -1,0 +1,15 @@
+{
+  "nav": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "upload": "Upload PDF",
+    "history": "History",
+    "application": "Application",
+    "books": "Books",
+    "configuration": "Configuration",
+    "users": "Users",
+    "account": "Account",
+    "openApp": "Open App",
+    "apiDocumentation": "API Documentation"
+  }
+}
